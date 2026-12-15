@@ -11,7 +11,7 @@ IUSE="systemd"
 RDEPEND="
 	systemd? ( >=sys-apps/systemd-217 )
 	!systemd? ( || (
-		sys-fs/mdevd
+		( sys-fs/mdevd sys-libs/libudev-zero )
 		sys-apps/systemd-utils[udev]
 	) )
 "
